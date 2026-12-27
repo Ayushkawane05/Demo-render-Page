@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="refresh" content="30" />
+    <title>RecoverAI - Loading</title>
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: #ffffff;
+        color: #111111;
+      }
+      h1 {
+        font-size: 2.5rem;
+        font-weight: 600;
+        margin: 0;
+      }
+      p {
+        margin: 0;
+        color: #555555;
+      }
+      .dots::after {
+        content: "";
+        animation: dots 1.5s steps(4, end) infinite;
+      }
+      @keyframes dots {
+        0% { content: ""; }
+        25% { content: "."; }
+        50% { content: ".."; }
+        75% { content: "..."; }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>RecoverAI</h1>
+    <p>Loading<span class="dots"></span></p>
+    <p>The application is being deployed. This page refreshes every 30 seconds.</p>
+  </body>
+</html>
